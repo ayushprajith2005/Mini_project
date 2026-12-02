@@ -1,3 +1,10 @@
+##  RainXplain: Explainable AI (XAI) Documentation & Reports
+
+All final review presentations, full project reports, and the IEEE research paper are available in the shared Drive folder:
+
+- **Project Reports, Presentation & IEEE Paper:** [View on Google Drive](https://drive.google.com/drive/folders/1iRbcLGcv0uDPh4fxnYzy8_1zp7f7qoLX?usp=drive_link)
+
+
 # 🌧️ RainXplain: Explainable AI (XAI) System for Heavy Rain Event Prediction
 
 > **SDG 9: Industry, Innovation & Infrastructure** — Building climate-resilient early warning systems with glass-box Explainable AI (SHAP + LIME) for extreme rainfall and urban flood risk mitigation.
